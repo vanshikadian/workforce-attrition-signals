@@ -1,0 +1,8 @@
+jolts.db
+raw/
+charts/
+FINDINGS.md
+VERIFICATION.md
+__pycache__/
+*.pyc
+.DS_Store
